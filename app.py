@@ -13,8 +13,6 @@ import faiss
 import gradio as gr
 from PIL import Image
 from torchvision import transforms
-from sklearn.model_selection import train_test_split
-import kagglehub
 
 # ============================================================
 # 1. SETUP PATH & DATASET LOKAL
