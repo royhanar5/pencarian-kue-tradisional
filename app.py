@@ -15,24 +15,10 @@ from PIL import Image
 from torchvision import transforms
 
 # ============================================================
-# 1. SETUP PATH & DATASET LOKAL
+# 1. SETUP PATH
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
-
-print("Memeriksa dataset Kue Indonesia...")
-
-DATA_ROOT = BASE_DIR / "dataset"
-TRAIN_ROOT = DATA_ROOT / "train"
-VAL_ROOT = DATA_ROOT / "validation"
-TEST_ROOT = DATA_ROOT / "test"
-
-if not TRAIN_ROOT.exists():
-    raise FileNotFoundError(
-        f"Folder dataset training tidak ditemukan: {TRAIN_ROOT}"
-    )
-
-print(f"Dataset siap digunakan: {DATA_ROOT}")
 
 # Folder output lokal untuk menyimpan indeks & hasil
 OUT_DIR = BASE_DIR / "hasil_eksperimen"
